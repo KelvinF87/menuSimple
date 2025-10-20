@@ -33,7 +33,7 @@ function App() {
   return (
     <div className="app-container">
       <h1>🍽️ Menú de Platos</h1>
-      {loading && <p>Cargando platos...</p>}
+      {loading && <span class="loader"></span>}
       {error && <p className="error">{error}</p>}
       {!loading && !error && <MenuList meals={meals} />}
     </div>
